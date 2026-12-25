@@ -1,0 +1,30 @@
+name: Import du site DATANEX
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    if: github.repository == 'JeffMichel/datanex-site'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recuperer et committer les fichiers du site
+        run: |
+          set -euo pipefail
+          PAGE="https://tmpfiles.org/wIAUq99hf57M/datanex-site.tgz"
+          DL=$(curl -fsSL -A "Mozilla/5.0" "$PAGE" | grep -o 'https://tmpfiles.org/dl/[^"]*' | head -1)
+          echo "archive: $DL"
+          curl -fsSL -A "Mozilla/5.0" "$DL" -o /tmp/datanex-site.tgz
+          tar -tzf /tmp/datanex-site.tgz | head -30
+          tar -xzf /tmp/datanex-site.tgz -C "$GITHUB_WORKSPACE"
+          rm -rf "$GITHUB_WORKSPACE/.github"
+          git config user.name "Michel Jefferson"
+          git config user.email "JeffMichel@users.noreply.github.com"
+          git add -A
+          git commit -m "Ajoute le site vitrine DATANEX et sa configuration Netlify"
+          git push origin HEAD:main
