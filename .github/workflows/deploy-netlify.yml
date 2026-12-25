@@ -1,0 +1,22 @@
+name: Déploiement Netlify
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  declencher-netlify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Déclencher le déploiement Netlify
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          curl --fail --silent --show-error --request POST \
+            --header 'Content-Type: application/json' \
+            --data '{"trigger_title":"Déploiement automatique depuis GitHub"}' \
+            "$NETLIFY_BUILD_HOOK"
