@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="DATANEX symbole">
+  <g fill="none" stroke="#DBFE01" stroke-width="30" stroke-linecap="butt" stroke-linejoin="miter">
+    <polyline points="34,98 120,22 206,98"/>
+    <polyline points="34,142 120,218 206,142"/>
+  </g>
+  <polygon points="120,93 147,120 120,147 93,120" fill="#DBFE01"/>
+</svg>

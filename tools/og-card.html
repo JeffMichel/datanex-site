@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>DATANEX — carte Open Graph</title>
+<style>
+  @font-face { font-family: 'Archivo Black'; font-weight: 400; src: url('../assets/fonts/f1.woff2') format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 400 900; src: url('../assets/fonts/f2.woff2') format('woff2'); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; background: #111E26; }
+  .card {
+    position: relative; width: 1200px; height: 630px; overflow: hidden;
+    background:
+      radial-gradient(55% 60% at 50% 0%, rgba(219,254,1,.14), transparent 70%),
+      #111E26;
+    color: #EDF2F6; font-family: 'Inter', Arial, sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+  }
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(219,254,1,.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(219,254,1,.07) 1px, transparent 1px);
+    background-size: 60px 60px;
+    -webkit-mask-image: radial-gradient(75% 80% at 50% 45%, #000 15%, transparent 80%);
+  }
+  .net { position: absolute; inset: 0; }
+  .logo { position: relative; width: 640px; height: auto; }
+  .title {
+    position: relative; margin-top: 26px;
+    font-family: 'Archivo Black', 'Arial Black', sans-serif; font-weight: 400;
+    font-size: 52px; line-height: 1.05; text-align: center; letter-spacing: -.005em;
+  }
+  .title span { color: #DBFE01; }
+  .sub {
+    position: relative; margin-top: 20px;
+    font-size: 20px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: rgba(237,242,246,.7);
+  }
+  .sub b { color: #DBFE01; font-weight: 800; }
+  .frame { position: absolute; inset: 22px; border: 1px solid rgba(219,254,1,.3); }
+  .red { position: absolute; right: 46px; bottom: 46px; width: 20px; height: 20px; background: #FF2801; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="grid"></div>
+    <svg class="net" viewBox="0 0 1200 630" fill="none">
+      <path d="M0 520 180 430 340 500 520 410 700 480 880 390 1060 455 1200 380" stroke="#DBFE01" stroke-opacity=".22" stroke-width="2"/>
+      <path d="M0 130 150 90 310 160 470 80 650 140 820 70 990 130 1200 60" stroke="#DBFE01" stroke-opacity=".14" stroke-width="2"/>
+      <path d="M180 430 310 160M520 410 470 80M880 390 820 70M1060 455 990 130" stroke="#DBFE01" stroke-opacity=".1" stroke-width="1.5"/>
+      <circle cx="180" cy="430" r="5" fill="#DBFE01" fill-opacity=".7"/>
+      <circle cx="520" cy="410" r="5" fill="#DBFE01" fill-opacity=".7"/>
+      <circle cx="880" cy="390" r="6" fill="#FF2801"/>
+      <circle cx="880" cy="390" r="16" stroke="#FF2801" stroke-opacity=".4" stroke-width="1.5"/>
+      <circle cx="310" cy="160" r="4" fill="#EDF2F6" fill-opacity=".5"/>
+      <circle cx="820" cy="70" r="4" fill="#EDF2F6" fill-opacity=".5"/>
+    </svg>
+    <div class="frame"></div>
+    <img class="logo" src="../assets/brand/logo-datanex.svg" alt="DATANEX">
+    <div class="title">La technologie, <span>expliquée simplement.</span></div>
+    <div class="sub"><b>@datanex.tech</b> &nbsp;·&nbsp; Informatique · Réseaux · Cyber · IA</div>
+    <div class="red"></div>
+  </div>
+</body>
+</html>
