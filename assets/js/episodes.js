@@ -11,10 +11,20 @@
  *   tags     : 1 à 3 mots-clés courts
  *   duration : durée affichée (ex. « 40 s »), facultatif
  *   url      : lien vers la vidéo (par défaut : le profil TikTok)
- *   art      : illustration vectorielle de la vignette : 'message' | 'ip'
+ *   art      : illustration vectorielle de la vignette : 'message' | 'ip' | 'vpn'
  *              (laisser 'generic' pour une vignette neutre)
  */
 window.DATANEX_EPISODES = [
+  {
+    number: 3,
+    title: "C’est quoi un VPN et à quoi ça sert ?",
+    summary:
+      "Réseau privé virtuel : un tunnel chiffré qui protège tes échanges, masque ton adresse IP et renforce ta confidentialité en ligne.",
+    tags: ["Cybersécurité", "Réseaux"],
+    duration: "52 s",
+    url: "https://www.tiktok.com/@datanex.tech",
+    art: "vpn",
+  },
   {
     number: 2,
     title: "Comprendre l’adresse IP",
